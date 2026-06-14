@@ -13,7 +13,7 @@ services:
       - PORT=8005
       - DEBUG=false
       - MONGODB_URI=${MONGODB_URI:-mongodb://host.docker.internal:27017}
-      - MONGODB_DB_NAME=${MONGODB_DB_NAME:-deligo}
+      - MONGODB_DB_NAME=${MONGODB_DB_NAME:-test}
       - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
       - OPENROUTER_MODEL=${OPENROUTER_MODEL:-meta-llama/llama-3.1-8b-instruct:free}
       - OPENROUTER_BASE_URL=${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}

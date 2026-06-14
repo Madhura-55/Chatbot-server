@@ -204,7 +204,7 @@ class RAGPipeline:
         n = n_results or self.settings.max_context_docs
 
         try:
-            query_embedding = self.embeddings.embed_text(message, task_type="retrieval_query")
+            query_embedding = self.embeddings.embed_text(message, task_type="RETRIEVAL_QUERY")
             results = self.vector_store.query(query_embedding, n_results=n)
         except Exception as e:
             logger.error(f"Policy retrieval failed: {e}")

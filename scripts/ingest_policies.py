@@ -14,7 +14,11 @@ Usage:
 
 import argparse
 import re
+import sys
 from pathlib import Path
+
+# Ensure the Chatbot-server root is on sys.path so config/services are importable
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from loguru import logger
 
@@ -127,7 +131,7 @@ def main():
             "source_file": chunk["source_file"],
         })
 
-    embeddings_list = embeddings.embed_batch(documents, task_type="retrieval_document")
+    embeddings_list = embeddings.embed_batch(documents, task_type="RETRIEVAL_DOCUMENT")
 
     vector_store.upsert_documents(
         ids=ids,

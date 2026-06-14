@@ -101,7 +101,7 @@ class StatusResponse(BaseModel):
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Application lifecycle manager."""
-    global mongo_service, vector_store, gemini_service, rag_pipeline
+    global mongo_service, vector_store, embedding_service, llm_service, rag_pipeline
 
     logger.info("Starting Deligo RAG Chatbot Server...")
 
@@ -117,7 +117,8 @@ async def lifespan(app: FastAPI):
     rag_pipeline = RAGPipeline(
         mongo_service=mongo_service,
         vector_store=vector_store,
-        gemini_service=gemini_service,
+        embedding_service=embedding_service,
+        llm_service=llm_service,
     )
 
     logger.info("Chatbot server started successfully")
