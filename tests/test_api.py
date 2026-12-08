@@ -120,18 +120,12 @@ def test_admin_api_is_admin_only(app):
         assert "conversations" in stats and "tool_calls" in stats
 
 
-def test_seller_assistant(app, fake_llm):
-    listing = {"title": "Steel Bottle 1L", "category": "Home & Kitchen", "description": "<p>Keeps cold.</p>",
-               "suggestedPrice": 499, "pricingStrategy": "Value-based", "keywords": ["bottle"]}
-    fake_llm.create_responses = [make_message([{"type": "text", "text": json.dumps(listing)}])]
+def test_seller_listing_helper_moved_out(app):
+    # The listing helper lives in the separate seller assistant service now.
     with TestClient(app) as c:
-        body = {"task": "generate-listing", "payload": {"name": "steel bottle", "costPrice": 200}}
-        assert c.post("/v1/seller/assistant", json=body, headers=auth("customer")).status_code == 403
-        r = c.post("/v1/seller/assistant", json=body,
+        r = c.post("/v1/seller/assistant", json={"task": "general-query", "payload": {"query": "hi"}},
                    headers=auth("seller", sub=SELLER_USER, seller_id=SELLER_PROFILE))
-        assert r.status_code == 200 and r.json()["data"]["suggestedPrice"] == 499
-        fmt = fake_llm.created[0]["output_config"]["format"]
-        assert fmt["type"] == "json_schema"
+        assert r.status_code == 404
 
 
 def test_health_and_ready(app):

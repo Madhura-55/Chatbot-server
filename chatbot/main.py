@@ -13,7 +13,7 @@ from fastapi.responses import JSONResponse
 from loguru import logger
 
 from . import db as dbmod
-from .api import admin, chat, conversations, seller
+from .api import admin, chat, conversations
 from .config import Settings, get_settings
 from .rag.embeddings import make_embedder
 from .rag.index import build_index, load_index
@@ -103,7 +103,7 @@ def create_app(
         allow_methods=["GET", "POST", "PUT", "DELETE"],
         allow_headers=["Authorization", "Content-Type"],
     )
-    for r in (chat.router, conversations.router, seller.router, admin.router):
+    for r in (chat.router, conversations.router, admin.router):
         app.include_router(r)
 
     @app.get("/health", tags=["system"])

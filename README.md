@@ -16,7 +16,6 @@ Chatbot server (FastAPI, port 8005)
   rag/           chunking → contextual retrieval → embeddings + BM25 → RRF fusion → rerank
   store.py       conversations in MongoDB (chat_conversations), owned by the token's user
   api/admin.py   policies, reindex, conversations, usage stats (admins)
-  api/seller.py  listing generator and Q&A for the seller dashboard
   │                     │                          │
   ▼                     ▼                          ▼
 MongoDB (Deligo's)   search server :8002       demand service :8004/mcp
@@ -92,12 +91,13 @@ Measure it with `python -m scripts.eval_retrieval` (add `--rerank` to include re
 | GET | `/v1/conversations` | own conversations |
 | GET / DELETE | `/v1/conversations/{id}` | owner only |
 | POST | `/v1/conversations/{id}/feedback` | owner only (`up`/`down`) |
-| POST | `/v1/seller/assistant` | sellers, admins (`generate-listing`, `general-query`) |
 | GET | `/v1/admin/policies`, `/v1/admin/policies/{id}` | admins |
 | PUT / DELETE | `/v1/admin/policies/{id}` | admins |
 | POST / GET | `/v1/admin/reindex` | admins (rebuild the policy index in the background) |
 | GET | `/v1/admin/conversations`, `/v1/admin/conversations/{id}` | admins |
 | GET | `/v1/admin/stats?days=7` | admins (conversations, tokens, tool calls, feedback) |
+
+The seller listing generator and seller Q&A are not part of the chatbot: they run in the separate seller assistant service (port 8006).
 | GET | `/health`, `/ready` | anyone |
 
 For local testing, `python -m chatbot.devtoken --role customer --sub <user id>` prints a token.
