@@ -1,0 +1,30 @@
+{"q": "how long until my money comes back after I send something back", "doc": "return_policy", "heading": "Refunds"}
+{"q": "I got the wrong item in my parcel, what do I do", "doc": "return_policy", "heading": "Damaged or Wrong Items"}
+{"q": "can I send back opened lipstick", "doc": "return_policy", "heading": "Non-Returnable Categories"}
+{"q": "how many days do I have to return a shirt", "doc": "return_policy", "heading": "Eligibility"}
+{"q": "steps to start a return", "doc": "return_policy", "heading": "Process"}
+{"q": "is delivery free if I spend 600 rupees", "doc": "shipping_policy", "heading": "Shipping Charges"}
+{"q": "when will my package arrive in a village", "doc": "shipping_policy", "heading": "Delivery Timelines"}
+{"q": "what happens if nobody is home when the courier comes", "doc": "shipping_policy", "heading": "Failed Delivery Attempts"}
+{"q": "can I pay cash when the parcel arrives for a 4000 rupee phone", "doc": "shipping_policy", "heading": "Cash on Delivery"}
+{"q": "I want to ship to my office instead, order already dispatched", "doc": "shipping_policy", "heading": "Address Changes"}
+{"q": "where do I see the tracking number", "doc": "shipping_policy", "heading": "Order Tracking"}
+{"q": "can I buy on instalments with my credit card", "doc": "payment_policy", "heading": "Accepted Payment Methods"}
+{"q": "money got debited but payment failed", "doc": "payment_policy", "heading": "Failed Payments"}
+{"q": "do you keep my card number", "doc": "payment_policy", "heading": "Payment Security"}
+{"q": "what percentage do you take from sellers of clothes", "doc": "seller_policy", "heading": "Commission"}
+{"q": "how often do sellers get paid", "doc": "seller_policy", "heading": "Payouts"}
+{"q": "documents needed to open a shop on deligo", "doc": "seller_policy", "heading": "Becoming a Seller"}
+{"q": "how fast must a seller dispatch an order", "doc": "seller_policy", "heading": "Seller Responsibilities"}
+{"q": "can I sell replica watches", "doc": "seller_policy", "heading": "Prohibited Items"}
+{"q": "my laptop broke after 3 months who fixes it", "doc": "warranty_policy", "heading": "Warranty Claims"}
+{"q": "I think the earphones I received are fake", "doc": "warranty_policy", "heading": "Genuine Product Guarantee"}
+{"q": "extended protection for accidental damage", "doc": "warranty_policy", "heading": "Deligo Protection Plan"}
+{"q": "forgot my password", "doc": "faq", "heading": "Account & Login"}
+{"q": "can I use two coupons on one order", "doc": "faq", "heading": "Loyalty & Discounts"}
+{"q": "change the size after ordering", "doc": "faq", "heading": "Orders"}
+{"q": "how do I close my account permanently", "doc": "account_policy", "heading": "Deleting Your Account"}
+{"q": "minimum age to sign up", "doc": "account_policy", "heading": "Creating an Account"}
+{"q": "how long do you keep my personal data after I leave", "doc": "privacy_policy", "heading": "Data Retention"}
+{"q": "which court handles legal disputes", "doc": "terms_of_service", "heading": "Dispute Resolution"}
+{"q": "can deligo suspend my account without warning", "doc": "terms_of_service", "heading": "Termination"}

@@ -14,3 +14,7 @@ env/
 chroma_db/
 *.log
 logs/
+
+# Policy search index (rebuild with: python -m scripts.ingest)
+index/
+.pytest_cache/
