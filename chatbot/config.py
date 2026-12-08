@@ -67,7 +67,6 @@ class Settings(BaseSettings):
     user_conversation_ttl_days: int = 30
     rate_limit_per_minute: int = 20
     guest_rate_limit_per_minute: int = 8
-    seller_assistant_rate_limit_per_minute: int = 10
 
     log_level: str = Field(default="INFO")
 
