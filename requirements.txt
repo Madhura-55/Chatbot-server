@@ -1,28 +1,25 @@
-# FastAPI Framework
-fastapi
-uvicorn[standard]
-python-multipart
+# Web server
+fastapi>=0.115
+uvicorn[standard]>=0.30
 
-# Database Connectivity
-pymongo
-motor
+# Claude API, and the MCP client for the demand service
+anthropic>=2.0
+mcp>=2.3,<3
+httpx2>=2.0
 
-# Vector Store
-chromadb
+# Identity
+pyjwt>=2.8
 
-# Google GenAI (embeddings)
-google-genai
+# Database (shared MongoDB with the Deligo app)
+motor>=3.5
+pymongo>=4.8
 
-# OpenRouter (OpenAI-compatible client)
-openai
+# Retrieval
+google-genai>=1.0
+numpy>=1.26
+rank-bm25>=0.2.2
 
-# Configuration & Environment
-python-dotenv
-pydantic
-pydantic-settings
-
-# Logging
-loguru
-
-# Utilities
-typing-extensions
+# Config and logging
+pydantic>=2.7
+pydantic-settings>=2.3
+loguru>=0.7
